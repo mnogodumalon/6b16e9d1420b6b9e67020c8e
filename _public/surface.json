@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "mitgliedsantrag",
+      "component": "designed/Mitgliedsantrag",
+      "title": "Mitglied werden",
+      "endpoints": [
+        {
+          "entity": "mitgliedsantraege",
+          "op": "create",
+          "fields": [
+            "mitgliedsart",
+            "ermaessigung_nachweis",
+            "foerderbetrag",
+            "spende",
+            "anrede",
+            "vorname",
+            "nachname",
+            "geburtsdatum",
+            "strasse",
+            "hausnummer",
+            "plz",
+            "ort",
+            "email",
+            "telefon",
+            "zustimmung_erziehungsberechtigter",
+            "eb_vorname",
+            "eb_nachname",
+            "eb_email",
+            "arbeitsgruppen",
+            "zeitschrift",
+            "kontoinhaber",
+            "iban",
+            "sepa_zustimmung",
+            "satzung_akzeptiert",
+            "datenschutz_akzeptiert"
+          ],
+          "preset_fields": {
+            "status": "neu"
+          },
+          "main": true,
+          "typed": [
+            "mitgliedsart",
+            "ermaessigung_nachweis",
+            "foerderbetrag",
+            "spende",
+            "anrede",
+            "vorname",
+            "nachname",
+            "geburtsdatum",
+            "strasse",
+            "hausnummer",
+            "plz",
+            "ort",
+            "email",
+            "telefon",
+            "zustimmung_erziehungsberechtigter",
+            "eb_vorname",
+            "eb_nachname",
+            "eb_email",
+            "arbeitsgruppen",
+            "zeitschrift",
+            "kontoinhaber",
+            "iban",
+            "sepa_zustimmung",
+            "satzung_akzeptiert",
+            "datenschutz_akzeptiert"
+          ]
+        },
+        {
+          "entity": "familienmitglieder",
+          "op": "create",
+          "fields": [
+            "hauptmitglied",
+            "vorname",
+            "nachname",
+            "geburtsdatum"
+          ],
+          "typed": [
+            "vorname",
+            "geburtsdatum"
+          ]
+        }
+      ]
+    }
+  ]
+}
