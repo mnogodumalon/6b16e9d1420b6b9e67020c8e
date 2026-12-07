@@ -1,0 +1,18 @@
+{
+  "entities": {
+    "Mitgliedsanträge": {
+      "placeholders_set": 18,
+      "defaults_keys": [
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da der Grundbeitrag von der Mitgliedsart abhängt und dafür eine Fallunterscheidung nötig wäre."
+    },
+    "Familienmitglieder": {
+      "placeholders_set": 4,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten eines Familienmitglieds ohne Datumspaar oder Mengenfelder, daher keine Formeln und keine sinnvollen Standardwerte."
+    }
+  }
+}

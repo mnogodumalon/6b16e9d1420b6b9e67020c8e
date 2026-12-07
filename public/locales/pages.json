@@ -1,0 +1,33 @@
+{
+  "pages": {
+    "en": {
+      "Aktivieren": "Activate",
+      "Alle Anträge sind bearbeitet.": "All applications have been processed.",
+      "Angaben unvollständig": "Details incomplete",
+      "Angaben vollständig": "Details complete",
+      "Antrag erfassen": "Record application",
+      "Anträge je Mitgliedsart": "Applications by membership type",
+      "Beiträge in Prüfung": "Contributions under review",
+      "Den Status ändert die Prüfung im Ablauf „Antrag prüfen“.": "The status is changed by the review in the \"Review application\" workflow.",
+      "Ergänzen": "Complete",
+      "Familien & ihre Mitglieder": "Families & their members",
+      "Im Ablauf bestätigen": "Confirm in workflow",
+      "Kein ermäßigter Antrag wartet auf Prüfung.": "No reduced-rate application is awaiting review.",
+      "Keine offenen Anträge von Minderjährigen.": "No open applications from minors.",
+      "Minderjährige: Erziehungsberechtigte": "Minors: legal guardians",
+      "Mitgliedsart": "Membership type",
+      "Nachweis fehlt": "Proof missing",
+      "Nachweis prüfen (ermäßigt)": "Review proof (reduced)",
+      "Nachweis vorhanden": "Proof available",
+      "Noch keine Familienanträge — zuletzt: {0}": "No family applications yet — latest: {0}",
+      "Noch keine Familienanträge.": "No family applications yet.",
+      "Noch keine Familienmitglieder": "No family members yet",
+      "Offene Anträge": "Open applications",
+      "Ohne Mitgliedsnummer": "Without membership number",
+      "Prüfen": "Review",
+      "Status wird im Ablauf bestätigt": "Status is confirmed in the workflow",
+      "{0} warten auf deine Prüfung — {1} offen.": "{0} awaiting your review — {1} open."
+    }
+  },
+  "v": 1
+}

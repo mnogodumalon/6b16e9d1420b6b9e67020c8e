@@ -1,0 +1,28 @@
+{
+  "MitgliedsantraegeDialog.tsx": {
+    "foerderbetrag": "z. B. 120",
+    "spende": "z. B. 25",
+    "jahresbeitrag": "z. B. 85",
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "geburtsdatum": "Wann wurdest du geboren?",
+    "strasse": "z. B. Lindenweg",
+    "hausnummer": "z. B. 12a",
+    "plz": "z. B. 80331",
+    "ort": "z. B. München",
+    "email": "z. B. anna@beispiel.de",
+    "eb_vorname": "z. B. Thomas",
+    "eb_nachname": "z. B. Müller",
+    "eb_email": "z. B. thomas@beispiel.de",
+    "kontoinhaber": "z. B. Anna Müller",
+    "iban": "z. B. DE89 3704 0044 0532 0130 00",
+    "mitgliedsnummer": "z. B. M-2026-001",
+    "pruefvermerk": "Notizen zur Prüfung"
+  },
+  "FamilienmitgliederDialog.tsx": {
+    "hauptmitglied": "Zu welchem Hauptmitglied?",
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "geburtsdatum": "Wann wurde die Person geboren?"
+  }
+}
